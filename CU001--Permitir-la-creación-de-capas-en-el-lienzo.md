@@ -1,4 +1,4 @@
-### 
+### Permitir la creación de capas en el lienzo
 
 ## Identificación
 
@@ -17,5 +17,11 @@
 ## Flujo
 
 |Autor | Sistema  |
+|-------|------------|
+|   |   |
+
+## Excepciones
+
+|Paso | Solución |
 |-------|------------|
 |   |   |
