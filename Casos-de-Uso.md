@@ -10,4 +10,4 @@
 | CU007 | Permite abrir archivos generados | Media  |
 | CU008 | Seleccionar el color a trabajar  | Media  |
 | CU009 | Mostrar menú despegable con las opciones abrir y guardar | Media  |
-| CU010 | Dar titulo a la ventana dependiendo su estado | Bajo |
+| CU010 | Dar titulo a la ventana dependiendo su estado | Baja |
