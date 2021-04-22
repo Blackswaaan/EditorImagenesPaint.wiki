@@ -4,13 +4,13 @@
 
 | Campo | Información|
 |-------|------------|
-|Autor |            |
-|Nombre |            |
+|Autor |  Angie          |
+|Nombre |  Aplicar filtros en una imagen          |
 |Descripción |            |
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
-|Precondiciones |            |
+|Precondiciones |  El editor debe tener una imagen cargada          |
 |Postcondiciones  |            |
 |Mockup |            |
 
