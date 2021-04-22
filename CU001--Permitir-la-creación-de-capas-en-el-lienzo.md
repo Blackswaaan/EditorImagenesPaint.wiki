@@ -1,9 +1,21 @@
 ### 
+
 ## Identificación
+
 | Campo | Información|
 |-------|------------|
+|Autor |            |
 |Nombre |            |
-|Nombre |            |
-|Nombre |            |
-|Nombre |            |
-|Nombre |            |
+|Descripción |            |
+|Datos entrada |            |
+|Datos salida |            |
+|Actor |            |
+|Precondiciones |            |
+|Postcondiciones  |            |
+|Mockup |            |
+
+## Flujo
+
+|Autor | Sistema  |
+|-------|------------|
+|   |   |
