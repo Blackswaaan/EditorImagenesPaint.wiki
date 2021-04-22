@@ -9,7 +9,7 @@
 |Descripción |            |
 |Datos entrada |            |
 |Datos salida |            |
-|Actor |            |
+|Actor |  Usuario          |
 |Precondiciones |            |
 |Postcondiciones  |            |
 |Mockup |            |
