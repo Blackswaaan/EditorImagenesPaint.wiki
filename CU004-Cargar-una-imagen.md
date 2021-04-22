@@ -11,7 +11,7 @@
 |Datos salida | Se cargó la imagen en el edito            |
 |Actor |  Usuario          |
 |Precondiciones |            |
-|Postcondiciones  | El editor cuenta con una imagen para ser modificada. Si ya existia una imagen la reemplaza y borra el historial de filtros aplicados           |
+|Postcondiciones  | El editor cuenta con una imagen para ser modificada. Si ya existía una imagen la reemplaza            |
 |Mockup |            |
 
 ## Flujo
