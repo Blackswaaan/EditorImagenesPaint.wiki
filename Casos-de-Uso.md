@@ -2,7 +2,7 @@
 | Código| Nombre corto | Prioridad |
 | -------|------------|------------ |
 |[CU001](CU001--Permitir-la-creación-de-capas-en-el-lienzo) | Permitir la creación de capas en el lienzo  | Media  |
-| CU002 | Crear figuras simples  | Media  |
+| [CU002](CU002---Crear-figuras-simples) | Crear figuras simples  | Media  |
 | CU003 | Crear trazos y poder borrarlos| Media  |
 | CU004 | Cargar una imagen | Alta |
 | CU005 | Aplicar filtros en una imagen   | Alta |
