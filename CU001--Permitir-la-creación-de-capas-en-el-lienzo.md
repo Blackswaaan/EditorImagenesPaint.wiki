@@ -12,7 +12,7 @@
 |Actor |  Usuario          |
 |Precondiciones |            |
 |Postcondiciones  |            |
-|Mockup |   ![](https://app.diagrams.net/#G1SPu-C79bWquyE72xaKeQF4aydhZiLvlU)        |
+|Mockup |   ![Capas](https://user-images.githubusercontent.com/79288789/116623762-596dc580-a90c-11eb-8cb2-5263665a06a1.PNG)       |
 
 ## Flujo
 
