@@ -1,3 +1,3 @@
 Welcome to the EditorImagenesPaint wiki!
 
-Desarrollora: Angie N. Gonzalez Salas
+Desarrolladora: Angie N. Gonzalez Salas
