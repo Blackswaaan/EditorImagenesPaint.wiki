@@ -19,8 +19,9 @@
 
 |Autor | Sistema  |
 |-------|------------|
-|   |   |
-
+| 1. Hacer click sobre el menú despegable   |   |
+| 2. Seleccionar el filtro deseado |   |
+|   |  3. Aplicar el filtro seleccionado a la imagen|
 ## Excepciones
 
 |Paso | Solución |
