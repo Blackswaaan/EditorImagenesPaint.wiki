@@ -19,7 +19,10 @@
 
 |Autor | Sistema  |
 |-------|------------|
-|   |   |
+| 1. Hacer click sobre el botón "figuras" |   |
+|   |2. Desplegar el menú de figuras   |
+| 3. Seleccionar la figura deseada  |   |
+|   | 4. Crear la figura en el lienzo  |
 
 ## Excepciones
 
