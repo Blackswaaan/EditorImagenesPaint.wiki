@@ -4,9 +4,9 @@
 
 | Campo | Información|
 |-------|------------|
-|Autor |            |
-|Nombre |            |
-|Descripción |            |
+|Autor | Angie           |
+|Nombre |   Mostrar menú despegable con las opciones abrir y guardar          |
+|Descripción | Cuando se dé click sobre el menú aparecerán las opciones de  “Abrir” y “Guardar” , con el fin de tener un acceso directo e intuitivo a las herramientas de persistencia. En adición deben estar la opción “Salir”  que permita salir de la aplicación y "Acerca de" para mostrar información de la aplicación y créditos de desarrollo         |
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
