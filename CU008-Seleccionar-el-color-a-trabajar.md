@@ -10,9 +10,9 @@
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
+| Requerimiento base  |   |
 |Precondiciones |            |
 |Postcondiciones  |            |
-| Requerimiento base  |   |
 |Mockup |            |
 
 ## Flujo
