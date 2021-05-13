@@ -6,8 +6,8 @@
 | [CU003](CU003-Cargar-una-imagen) | Cargar una imagen | Alta |
 | [CU004](CU004-Guardar-una-imagen) | Guardar una imagen | Alta |
 | [CU005](CU005-Aplicar-filtros-en-una-imagen) | Aplicar filtros en una imagen   | Alta |
-| [CU006](CU006--Generar-archivos-en-formato-PNG) | Permitir abrir archivos generados en la aplicación  | Media  |
-| [CU007](CU007--Generar-archivos-en-formato-PNG) | Generar archivos en formato PNG o JPG | Media  |
+| [CU006](CU006--Generar-archivos-en-formato-PNG) | Generar archivos en formato PNG o JPG | Media  |
+| [CU007](CU007--Permitir-abrir-archivos-generados-en-la-aplicación) | Permitir abrir archivos generados en la aplicación | Media  |
 | [CU008](CU008-Seleccionar-el-color-a-trabajar) | Seleccionar el color a trabajar  | Media  |
 | [CU009](CU009-Mostrar-menú-despegable-con-las-opciones-abrir-y-guardar) | Mostrar menú despegable con las opciones abrir y guardar | Media  |
 
