@@ -7,8 +7,8 @@
 |Autor |   Angie         |
 |Nombre |  Guardar una imagen          |
 |Descripción | Permite al usuario guardar la imagen editada en la aplicación         |
-|Datos entrada |            |
-|Datos salida | Ruta: dirección del directorio en el dispositivo en donde se encuentra la imagen, nombre de la imagen, tipo de la imagen            |
+|Datos entrada |  Ruta: dirección del directorio en el dispositivo en donde se encuentra la imagen, nombre de la imagen, tipo de la imagen          |
+|Datos salida | Nueva ruta: dirección del directorio en el dispositivo en donde va a guardar la imagen, nombre de la imagen, tipo de la imagen            |
 |Actor |  Usuario          |
 | Requerimiento base  | RQ004  |
 |Precondiciones |     Tener una imagen cargada en la aplicación  |
@@ -22,11 +22,11 @@
 |-------|------------|
 | 1. Hacer click sobre el botón "Imagen" |   |
 |   | 2. Desplegar el menú de imagen   |
-| 3. Seleccionar la opción abrir imagen |   |
+| 3. Seleccionar la opción guardar imagen |   |
 |   |4. Mostrar la ventana que permite ver las carpetas y archivos del equipo   |
-| 5. Seleccionar la ruta de la imagen que se va a cargar en la aplicación  |   |
-| 6. Hacer click sobre el botón "abrir" de la ventana  |   |
-|   | 7. Cargar la imagen en la aplicación  |
+| 5. Seleccionar la ruta donde se va a guardar la imagen  |   |
+| 6. Hacer click sobre el botón "guardar" de la ventana  |   |
+|   | 7. Guardar la imagen  en la ruta que fue seleccionada previamente  |
 ## Excepciones
 
 |Paso | Solución |
