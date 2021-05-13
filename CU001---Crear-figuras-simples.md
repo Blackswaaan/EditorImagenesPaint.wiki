@@ -17,7 +17,7 @@
 
 ## Flujo
 
-|Autor | Sistema  |
+|Actor | Sistema  |
 |-------|------------|
 | 1. Hacer click sobre el botón "figuras" |   |
 |   |2. Desplegar el menú de figuras   |
