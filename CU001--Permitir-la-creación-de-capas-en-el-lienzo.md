@@ -10,6 +10,7 @@
 |Datos entrada |  N/A          |
 |Datos salida |   N/A            |
 |Actor |  Usuario          |
+| Requerimiento base  |   |
 |Precondiciones |  Debe existir un lienzo de trabajo          |
 |Postcondiciones  |            |
 |Mockup |   ![Capas](https://user-images.githubusercontent.com/79288789/116623762-596dc580-a90c-11eb-8cb2-5263665a06a1.PNG)       |
