@@ -6,7 +6,7 @@
 |-------|------------|
 |Autor |   Angie         |
 |Nombre |  Cargar una imagen          |
-|Descripción | Permite al usuario cargar la imagen que va ser editada en el editor           |
+|Descripción | Permite al usuario cargar la imagen que a editar en la aplicación         |
 |Datos entrada | Ruta: dirección del directorio en el dispositivo en donde se encuentra la imagen, nombre de la imagen, tipo de la imagen            |
 |Datos salida | Se cargó la imagen en el edito            |
 |Actor |  Usuario          |
