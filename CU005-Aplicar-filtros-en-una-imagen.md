@@ -10,6 +10,7 @@
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
+| Requerimiento base  |   |
 |Precondiciones |  El editor debe tener una imagen cargada          |
 |Postcondiciones  |            |
 |Mockup |            |
