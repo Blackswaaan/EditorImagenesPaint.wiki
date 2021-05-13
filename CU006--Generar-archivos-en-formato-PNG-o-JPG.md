@@ -7,7 +7,7 @@
 |Autor |     Angie       |
 |Nombre |   Generar archivos en formato PNG o JPG        |
 |Descripción |  La aplicación genera archivos en formato PNG o JPG, mediante el menú despegable de archivo se puede seleccionar “Guardar” (Es la opción de guardar su trabajo actual). Cuando se dé click en “Guardar” abrirá una ventana en la cual permite seleccionar la ruta o carpeta de destino y poder guardar el trabajo actual en formato PNG o JPG.    |
-|Datos entrada |        |
+|Datos entrada |   N/A     |
 |Datos salida |  Ruta: dirección del directorio en el dispositivo del archivo         |
 |Actor |  Usuario          |
 | Requerimiento base  | RQ006   |
