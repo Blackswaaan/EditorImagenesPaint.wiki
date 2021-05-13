@@ -6,4 +6,4 @@ _Aplicación en java que permite realizar trazos, crear figuras simples y permit
 |JDK|1.8 o superior |
 
 
-Desarrolladora: Angie N. Gonzalez Salas 📌
+Desarrolladora: Angie N. Gonzalez S. 📌
