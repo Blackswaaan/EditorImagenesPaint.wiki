@@ -12,6 +12,7 @@
 |Actor |  Usuario          |
 |Precondiciones |            |
 |Postcondiciones  |            |
+| Requerimiento base  |   |
 |Mockup |            |
 
 ## Flujo
