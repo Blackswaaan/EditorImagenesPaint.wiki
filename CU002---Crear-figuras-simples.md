@@ -10,6 +10,7 @@
 |Datos entrada |     N/A       |
 |Datos salida |   N/A         |
 |Actor |    usuario        |
+| Requerimiento base  |   |
 |Precondiciones |      Debe existir un lienzo      |
 |Postcondiciones  |      Debe mostrar la figura seleccionada      |
 |Mockup |            |
