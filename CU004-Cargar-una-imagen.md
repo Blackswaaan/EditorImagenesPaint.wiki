@@ -13,7 +13,7 @@
 | Requerimiento base  | N/A  |
 |Precondiciones |        N/A    |
 |Postcondiciones  | El editor cuenta con una imagen para ser modificada. Si ya existía una imagen la reemplaza            |
-|Mockup |   ![imagen](https://user-images.githubusercontent.com/79288789/118159788-15d28b80-b3e3-11eb-80b5-a5be8216ec23.png)         |
+|Mockup |   ![imagen](https://user-images.githubusercontent.com/79288789/118159788-15d28b80-b3e3-11eb-80b5-a5be8216ec23.png) ![imagen2](https://user-images.githubusercontent.com/79288789/118164653-f179ad80-b3e8-11eb-8cba-b6a8c273dae9.PNG)        |
 
 ## Flujo
 
