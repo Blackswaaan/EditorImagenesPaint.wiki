@@ -6,7 +6,7 @@
 |-------|------------|
 |Autor |     Angie       |
 |Nombre |   Permitir abrir y generar archivos        |
-|Descripción |            |
+|Descripción |  La aplicación genera archivos en formato PNG o JPG, mediante el menú despegable de archivo se puede seleccionar “Guardar”(Es la opción de guardar su trabajo actual). Cuando se dé click en “Guardar” abrirá una ventana en la cual permite seleccionar la ruta o carpeta de destino y poder guardar el trabajo actual en formato PNG o JPG. Del mismo modo, debe existir la opción “Abrir” (Es la opción de abrir un archivo generado anteriormente, para cargarlo en el área de trabajo). Cuando se dé click en  “Abrir” abrirá una ventana para poder buscar la ruta o carpeta donde se encuentra el archivo de tipo imagen, donde al seleccionar y abrir el archivo se cargará en el área de trabajo.          |
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
