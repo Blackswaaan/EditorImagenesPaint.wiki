@@ -26,6 +26,7 @@
 | 5. Seleccionar la ruta de la imagen que se va a cargar en la aplicación  |   |
 | 6. Hacer click sobre el botón "abrir" de la ventana  |   |
 |   | 7. Cargar la imagen en la aplicación  |
+
 ## Excepciones
 
 |Paso | Solución |
