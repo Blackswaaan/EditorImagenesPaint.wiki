@@ -10,7 +10,7 @@
 |Datos entrada |    N/A        |
 |Datos salida |      N/A      |
 |Actor |  Usuario          |
-| Requerimiento base  |  N/A |
+| Requerimiento base  |  RQ03 |
 |Precondiciones |      Debe existir un lienzo de trabajo      |
 |Postcondiciones  |    Debe mostrar el trazo creado por el usuario         |
 |Mockup |  ![trazos](https://user-images.githubusercontent.com/79288789/118162889-e9b90980-b3e6-11eb-9355-52664ce63257.png)          |
