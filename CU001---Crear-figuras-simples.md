@@ -9,7 +9,7 @@
 |Descripción |  Permitir las creación de figuras simples: círculo, cuadrado, triángulo. Cuando se realice click al botón aparecerá un menú desplegable que muestra las opciones de figuras que se pueden realizar, donde al seleccionar la figura aparecerá en el área de dibujo y se les puede variar su tamaño.  |
 |Datos entrada |     N/A       |
 |Datos salida |   N/A         |
-|Actor |    usuario        |
+|Actor |    Usuario        |
 | Requerimiento base  |   RQ002  |
 |Precondiciones |      Debe existir un lienzo      |
 |Postcondiciones  |      Debe mostrar la figura seleccionada      |
