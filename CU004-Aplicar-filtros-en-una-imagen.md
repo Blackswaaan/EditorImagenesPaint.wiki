@@ -5,7 +5,7 @@
 | Campo | Información|
 |-------|------------|
 |Autor |  Angie          |
-|Nombre |  Aplicar filtros en una imagen          |
+|Nombre |  Aplicar filtros en una imagen. Para esto se debe tener un panel en el que se encuentre un menú despegable que muestre los filtros que se puede aplicar a una imagen, cada filtro permite aplicar cambios a la imagen cargada como lo son la rotación(Permite girar la imagen en la dirección indicada por el usuario (Izquierda o derecha)), reflejar la imagen en el sentido indicado (horizontal o vertical), invertir los colores de imagen (calculando el negativo del color), umbralizar (permite calcular la imagen umbralizada, convirtiendo a negro los valores bajo el valor del umbral y a a blanco los demás), cambiar escala de grises, o recortar la imagen (Permite recortar un margen a cada lado de la imagen). Cuando se realice click sobre cada botón aplicará el filtro sobre todo el área de trabajo         |
 |Descripción |            |
 |Datos entrada |            |
 |Datos salida |            |
