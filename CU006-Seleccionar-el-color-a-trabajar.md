@@ -4,9 +4,9 @@
 
 | Campo | Información|
 |-------|------------|
-|Autor |            |
-|Nombre |            |
-|Descripción |            |
+|Autor | Angie           |
+|Nombre |  Seleccionar el color a trabajar          |
+|Descripción | Permite seleccionar el color a usar. Mediante el botón "paleta de colores" se puede tener acceso a diferentes colores pues se abre una ventana con una paleta de colores           |
 |Datos entrada |            |
 |Datos salida |            |
 |Actor |  Usuario          |
