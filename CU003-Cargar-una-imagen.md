@@ -8,7 +8,7 @@
 |Nombre |  Cargar una imagen          |
 |Descripción | Permite al usuario cargar la imagen que será editada en la aplicación         |
 |Datos entrada | Ruta: dirección del directorio en el dispositivo en donde se encuentra la imagen, nombre de la imagen, tipo de la imagen            |
-|Datos salida | Se cargó la imagen en el edito            |
+|Datos salida |  N/A         |
 |Actor |  Usuario          |
 | Requerimiento base  | RQ004  |
 |Precondiciones |        N/A    |
