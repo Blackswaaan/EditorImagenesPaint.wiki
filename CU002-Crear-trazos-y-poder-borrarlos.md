@@ -17,7 +17,7 @@
 
 ## Flujo
 
-|Autor | Sistema  |
+|Actor | Sistema  |
 |-------|------------|
 | 1. Seleccionar el grosor del pincel    |   |
 | 2. Seleccionar el color del pincel  |    |
