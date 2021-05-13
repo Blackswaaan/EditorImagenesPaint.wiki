@@ -19,8 +19,10 @@
 
 |Autor | Sistema  |
 |-------|------------|
-|   |   |
-
+| 1. Seleccionar el grosor del pincel    |   |
+| 2. Seleccionar el color del pincel  |    |
+| 3. Trazar algo sobre el lienzo  |   |
+|   | 4. Dibujar el trazo sobre el lienzo de trabajo  |
 ## Excepciones
 
 |Paso | Solución |
