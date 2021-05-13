@@ -1,11 +1,11 @@
-### Generar archivos en formato PNG
+### Permitir abrir y generar archivos
 
 ## Identificación
 
 | Campo | Información|
 |-------|------------|
-|Autor |            |
-|Nombre |            |
+|Autor |     Angie       |
+|Nombre |   Permitir abrir y generar archivos        |
 |Descripción |            |
 |Datos entrada |            |
 |Datos salida |            |
