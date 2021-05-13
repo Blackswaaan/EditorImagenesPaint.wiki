@@ -11,7 +11,7 @@
 |Datos salida |   N/A         |
 |Actor |  Usuario          |
 | Requerimiento base  | RQ009  |
-|Precondiciones |            |
+|Precondiciones |       N/A     |
 |Postcondiciones  |    Mostrar el menú desplegable de archivo       |
 |Mockup | ![archivo](https://user-images.githubusercontent.com/79288789/118159768-11a66e00-b3e3-11eb-8c4b-cdc31a7b792e.png) |
 
