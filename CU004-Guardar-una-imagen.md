@@ -13,7 +13,8 @@
 | Requerimiento base  | RQ004  |
 |Precondiciones |       El editor cuenta con una imagen para ser modificada    |
 |Postcondiciones  |            |
-|Mockup |   ![imagen](https://user-images.githubusercontent.com/79288789/118159788-15d28b80-b3e3-11eb-80b5-a5be8216ec23.png) ![imagen2](https://user-images.githubusercontent.com/79288789/118164653-f179ad80-b3e8-11eb-8cba-b6a8c273dae9.PNG)        |
+|Mockup |   ![imagen](https://user-images.githubusercontent.com/79288789/118159788-15d28b80-b3e3-11eb-80b5-a5be8216ec23.png) ![guardarimagen](https://user-images.githubusercontent.com/79288789/118178149-3a396280-b3f9-11eb-9e49-c480204b2ef5.png)
+       |
 
 ## Flujo
 
