@@ -8,3 +8,4 @@
 | [CU005](CU005--Generar-archivos-en-formato-PNG) | Permitir abrir y generar archivos  | Media  |
 | [CU006](CU006-Seleccionar-el-color-a-trabajar) | Seleccionar el color a trabajar  | Media  |
 | [CU007](CU007-Mostrar-menú-despegable-con-las-opciones-abrir-y-guardar) | Mostrar menú despegable con las opciones abrir y guardar | Media  |
+| [CU008](CU008-Cargar-una-imagen) | Guardar una imagen | Alta |
