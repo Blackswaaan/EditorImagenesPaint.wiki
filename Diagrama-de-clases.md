@@ -1,2 +1,2 @@
 # Diagrama de Clases GUI
-# Diagrama de Clases 
+# Diagrama de Clases del sistema
