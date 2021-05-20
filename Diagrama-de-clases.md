@@ -1,2 +1,2 @@
 # [Diagrama de clases GUI](Diagrama-de-clases-GUI)
-# [Diagramas de clases del sistema](DDiagrama-de-clases-del-sistema) 
+# [Diagramas de clases del sistema](Diagrama-de-clases-del-sistema) 
