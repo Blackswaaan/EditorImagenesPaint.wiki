@@ -1,1 +1,1 @@
-en proceso
+![DiagramadeClases](https://user-images.githubusercontent.com/79288789/119063406-a50d0f80-b99e-11eb-8fd9-d694be6f466d.png)
